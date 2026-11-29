@@ -1,27 +1,20 @@
 {
   "changed": [
     {
-      "slug": "github-copilot",
-      "name": "GitHub Copilot",
-      "url": "https://github.com/features/copilot/plans",
-      "prevTextLength": 55,
-      "newTextLength": 43802
+      "slug": "windsurf",
+      "name": "Devin Desktop (formerly Windsurf)",
+      "url": "https://devin.ai/pricing",
+      "prevTextLength": 4237,
+      "newTextLength": 3899
     },
     {
-      "slug": "cursor",
-      "name": "Cursor",
-      "url": "https://cursor.com/pricing",
-      "prevTextLength": 15116,
-      "newTextLength": 15246
-    },
-    {
-      "slug": "openai-codex",
-      "name": "ChatGPT / Codex",
-      "url": "https://openai.com/chatgpt/pricing/",
-      "prevTextLength": 18738,
-      "newTextLength": 18755
+      "slug": "gemini-cli",
+      "name": "Gemini CLI / Code Assist",
+      "url": "https://codeassist.google/products/business",
+      "prevTextLength": 5411,
+      "newTextLength": 6297
     }
   ],
   "errored": [],
-  "checkedAt": "2026-11-28T17:22:00.511Z"
+  "checkedAt": "2026-11-29T17:25:53.211Z"
 }
