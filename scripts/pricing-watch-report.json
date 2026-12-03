@@ -1,55 +1,27 @@
 {
   "changed": [
     {
-      "slug": "cursor",
-      "name": "Cursor",
-      "url": "https://cursor.com/pricing",
-      "prevTextLength": 4174,
-      "newTextLength": 4174
-    },
-    {
       "slug": "windsurf",
       "name": "Devin Desktop (formerly Windsurf)",
       "url": "https://devin.ai/pricing",
-      "prevTextLength": 3899,
-      "newTextLength": 4767
+      "prevTextLength": 4767,
+      "newTextLength": 4768
     },
     {
       "slug": "openai-codex",
       "name": "ChatGPT / Codex",
       "url": "https://openai.com/chatgpt/pricing/",
-      "prevTextLength": 18755,
-      "newTextLength": 18997
+      "prevTextLength": 18997,
+      "newTextLength": 19064
     },
     {
       "slug": "gemini-cli",
       "name": "Gemini CLI / Code Assist",
       "url": "https://codeassist.google/products/business",
-      "prevTextLength": 5411,
-      "newTextLength": 6019
-    },
-    {
-      "slug": "kiro",
-      "name": "Kiro",
-      "url": "https://kiro.dev/pricing/",
-      "prevTextLength": 16777,
-      "newTextLength": 16849
-    },
-    {
-      "slug": "replit-agent",
-      "name": "Replit Agent",
-      "url": "https://replit.com/pricing",
-      "prevTextLength": 3193,
-      "newTextLength": 3211
-    },
-    {
-      "slug": "warp",
-      "name": "Warp",
-      "url": "https://www.warp.dev/pricing",
-      "prevTextLength": 51898,
-      "newTextLength": 52084
+      "prevTextLength": 6019,
+      "newTextLength": 3162
     }
   ],
   "errored": [],
-  "checkedAt": "2026-12-02T06:31:51.686Z"
+  "checkedAt": "2026-12-03T10:58:26.703Z"
 }
