@@ -1,27 +1,34 @@
 {
   "changed": [
     {
-      "slug": "windsurf",
-      "name": "Devin Desktop (formerly Windsurf)",
-      "url": "https://devin.ai/pricing",
-      "prevTextLength": 4767,
-      "newTextLength": 4768
+      "slug": "github-copilot",
+      "name": "GitHub Copilot",
+      "url": "https://github.com/features/copilot/plans",
+      "prevTextLength": 43802,
+      "newTextLength": 43820
     },
     {
       "slug": "openai-codex",
       "name": "ChatGPT / Codex",
       "url": "https://openai.com/chatgpt/pricing/",
-      "prevTextLength": 18997,
-      "newTextLength": 19064
+      "prevTextLength": 19064,
+      "newTextLength": 18690
     },
     {
       "slug": "gemini-cli",
       "name": "Gemini CLI / Code Assist",
       "url": "https://codeassist.google/products/business",
-      "prevTextLength": 6019,
-      "newTextLength": 3162
+      "prevTextLength": 3162,
+      "newTextLength": 5411
+    },
+    {
+      "slug": "warp",
+      "name": "Warp",
+      "url": "https://www.warp.dev/pricing",
+      "prevTextLength": 52084,
+      "newTextLength": 52110
     }
   ],
   "errored": [],
-  "checkedAt": "2026-12-03T10:58:26.703Z"
+  "checkedAt": "2026-12-04T17:42:51.685Z"
 }
