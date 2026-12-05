@@ -1,34 +1,20 @@
 {
   "changed": [
     {
-      "slug": "github-copilot",
-      "name": "GitHub Copilot",
-      "url": "https://github.com/features/copilot/plans",
-      "prevTextLength": 43802,
-      "newTextLength": 43820
-    },
-    {
       "slug": "openai-codex",
       "name": "ChatGPT / Codex",
       "url": "https://openai.com/chatgpt/pricing/",
-      "prevTextLength": 19064,
-      "newTextLength": 18690
+      "prevTextLength": 18690,
+      "newTextLength": 18669
     },
     {
       "slug": "gemini-cli",
       "name": "Gemini CLI / Code Assist",
       "url": "https://codeassist.google/products/business",
-      "prevTextLength": 3162,
-      "newTextLength": 5411
-    },
-    {
-      "slug": "warp",
-      "name": "Warp",
-      "url": "https://www.warp.dev/pricing",
-      "prevTextLength": 52084,
-      "newTextLength": 52110
+      "prevTextLength": 5411,
+      "newTextLength": 6113
     }
   ],
   "errored": [],
-  "checkedAt": "2026-12-04T17:42:51.685Z"
+  "checkedAt": "2026-12-05T17:44:45.230Z"
 }
