@@ -4,17 +4,17 @@
       "slug": "openai-codex",
       "name": "ChatGPT / Codex",
       "url": "https://openai.com/chatgpt/pricing/",
-      "prevTextLength": 18690,
-      "newTextLength": 18669
+      "prevTextLength": 18669,
+      "newTextLength": 18686
     },
     {
       "slug": "gemini-cli",
       "name": "Gemini CLI / Code Assist",
       "url": "https://codeassist.google/products/business",
-      "prevTextLength": 5411,
-      "newTextLength": 6113
+      "prevTextLength": 6113,
+      "newTextLength": 5411
     }
   ],
   "errored": [],
-  "checkedAt": "2026-12-05T17:44:45.230Z"
+  "checkedAt": "2026-12-06T17:39:18.256Z"
 }
