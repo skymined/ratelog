@@ -1,20 +1,27 @@
 {
   "changed": [
     {
+      "slug": "claude-code",
+      "name": "Claude Code",
+      "url": "https://claude.com/pricing",
+      "prevTextLength": 24172,
+      "newTextLength": 24206
+    },
+    {
+      "slug": "windsurf",
+      "name": "Devin Desktop (formerly Windsurf)",
+      "url": "https://devin.ai/pricing",
+      "prevTextLength": 4768,
+      "newTextLength": 5371
+    },
+    {
       "slug": "openai-codex",
       "name": "ChatGPT / Codex",
       "url": "https://openai.com/chatgpt/pricing/",
-      "prevTextLength": 18669,
-      "newTextLength": 18686
-    },
-    {
-      "slug": "gemini-cli",
-      "name": "Gemini CLI / Code Assist",
-      "url": "https://codeassist.google/products/business",
-      "prevTextLength": 6113,
-      "newTextLength": 5411
+      "prevTextLength": 18686,
+      "newTextLength": 18842
     }
   ],
   "errored": [],
-  "checkedAt": "2026-12-06T17:39:18.256Z"
+  "checkedAt": "2026-12-07T22:29:01.527Z"
 }
