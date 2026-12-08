@@ -3,78 +3,78 @@
     "url": "https://claude.com/pricing",
     "hash": "2369646aaa2a287bae92b60706b389ef9ee7f9af20c1c46e4e9518f247c0f5a1",
     "textLength": 24206,
-    "checkedAt": "2026-12-07T22:28:57.237Z"
+    "checkedAt": "2026-12-08T21:08:48.781Z"
   },
   "github-copilot": {
     "url": "https://github.com/features/copilot/plans",
     "hash": "ca5bed7e210cfb75e3077680dd172bc226cdaa22093b64fbb22f32b33b798f34",
     "textLength": 43820,
-    "checkedAt": "2026-12-07T22:28:57.630Z"
+    "checkedAt": "2026-12-08T21:08:49.108Z"
   },
   "cursor": {
     "url": "https://cursor.com/pricing",
     "hash": "3557f365cff6e585db656958ca56dd7ffef929fe1b53fecd23954437b43afe10",
     "textLength": 4174,
-    "checkedAt": "2026-12-07T22:28:57.964Z"
+    "checkedAt": "2026-12-08T21:08:49.338Z"
   },
   "windsurf": {
     "url": "https://devin.ai/pricing",
     "hash": "d4404c6a596278d15b172b11ee71f44a85348bf4cf65c9939438388d8f918ac9",
     "textLength": 5371,
-    "checkedAt": "2026-12-07T22:28:58.209Z"
+    "checkedAt": "2026-12-08T21:08:49.507Z"
   },
   "openai-codex": {
     "url": "https://openai.com/chatgpt/pricing/",
-    "hash": "5a192150b81e076f547bf1a16418d3b3c029d26dec192c535cbd40023e04781e",
-    "textLength": 18842,
-    "checkedAt": "2026-12-07T22:28:58.720Z"
+    "hash": "13bde98dd7c0f3faf5324ff79f5392f0ec85c2c50778ec38b2c5e108f4066de1",
+    "textLength": 18819,
+    "checkedAt": "2026-12-08T21:08:49.981Z"
   },
   "gemini-cli": {
     "url": "https://codeassist.google/products/business",
-    "hash": "01ae22553df992cad7b70d959238cbfb0514cd68056d5d9aca3a2ca547eb6f25",
-    "textLength": 5411,
-    "checkedAt": "2026-12-07T22:28:59.470Z"
+    "hash": "2b3f294ca9b2c22642eb474e234fe91af1acdb17693a82689488a794c4040b8f",
+    "textLength": 3105,
+    "checkedAt": "2026-12-08T21:08:50.652Z"
   },
   "amazon-q-developer": {
     "url": "https://aws.amazon.com/q/developer/pricing/",
     "hash": "e358179cafe70a0ba59db00c236a71573debf4bb448c86b17dce0cc693b6479d",
     "textLength": 17771,
-    "checkedAt": "2026-12-07T22:28:59.654Z"
+    "checkedAt": "2026-12-08T21:08:50.800Z"
   },
   "jetbrains-ai": {
     "url": "https://www.jetbrains.com/ai-ides/buy/",
     "hash": "851e7df9de3b187d47fa5389e6fc3a60dbb808392dbb71f15f94b9453bc3996d",
     "textLength": 34,
-    "checkedAt": "2026-12-07T22:29:00.059Z"
+    "checkedAt": "2026-12-08T21:08:50.929Z"
   },
   "kiro": {
     "url": "https://kiro.dev/pricing/",
     "hash": "4aa53954c37ea6b29e150d2744bfc24a464af44be4198dedb0ca175f3738e6f8",
     "textLength": 16849,
-    "checkedAt": "2026-12-07T22:29:00.243Z"
+    "checkedAt": "2026-12-08T21:08:51.020Z"
   },
   "replit-agent": {
     "url": "https://replit.com/pricing",
     "hash": "c71c3e918160887abe5551fe2bef9356dc9c597bb4151845fcb379f32969589d",
     "textLength": 3211,
-    "checkedAt": "2026-12-07T22:29:00.595Z"
+    "checkedAt": "2026-12-08T21:08:51.448Z"
   },
   "cline": {
     "url": "https://cline.bot/pricing",
     "hash": "12edb1195a0451a79263cb7ee653d335fa0401e40a03b84a034343331ce4b907",
     "textLength": 2876,
-    "checkedAt": "2026-12-07T22:29:00.828Z"
+    "checkedAt": "2026-12-08T21:08:51.591Z"
   },
   "zed": {
     "url": "https://zed.dev/pricing",
     "hash": "411ee69a70cefa6ef7dc0c4ed1db1b684638f0d237a3601cac478f0daac907f9",
     "textLength": 5642,
-    "checkedAt": "2026-12-07T22:29:00.996Z"
+    "checkedAt": "2026-12-08T21:08:51.913Z"
   },
   "warp": {
     "url": "https://www.warp.dev/pricing",
     "hash": "43d3d9da9c9584690858459a7ab58b9e485686a806b65fadb8b06cd7f9a5251d",
     "textLength": 52110,
-    "checkedAt": "2026-12-07T22:29:01.527Z"
+    "checkedAt": "2026-12-08T21:08:52.103Z"
   }
 }
