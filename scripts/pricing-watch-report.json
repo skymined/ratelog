@@ -1,20 +1,55 @@
 {
   "changed": [
     {
+      "slug": "claude-code",
+      "name": "Claude Code",
+      "url": "https://claude.com/pricing",
+      "prevTextLength": 24206,
+      "newTextLength": 24236
+    },
+    {
+      "slug": "cursor",
+      "name": "Cursor",
+      "url": "https://cursor.com/pricing",
+      "prevTextLength": 4174,
+      "newTextLength": 4188
+    },
+    {
+      "slug": "windsurf",
+      "name": "Devin Desktop (formerly Windsurf)",
+      "url": "https://devin.ai/pricing",
+      "prevTextLength": 5371,
+      "newTextLength": 5378
+    },
+    {
       "slug": "openai-codex",
       "name": "ChatGPT / Codex",
       "url": "https://openai.com/chatgpt/pricing/",
-      "prevTextLength": 18842,
-      "newTextLength": 18819
+      "prevTextLength": 18819,
+      "newTextLength": 18802
     },
     {
       "slug": "gemini-cli",
       "name": "Gemini CLI / Code Assist",
       "url": "https://codeassist.google/products/business",
-      "prevTextLength": 5411,
-      "newTextLength": 3105
+      "prevTextLength": 3105,
+      "newTextLength": 5411
+    },
+    {
+      "slug": "amazon-q-developer",
+      "name": "Amazon Q Developer",
+      "url": "https://aws.amazon.com/q/developer/pricing/",
+      "prevTextLength": 17771,
+      "newTextLength": 17793
+    },
+    {
+      "slug": "replit-agent",
+      "name": "Replit Agent",
+      "url": "https://replit.com/pricing",
+      "prevTextLength": 3211,
+      "newTextLength": 3203
     }
   ],
   "errored": [],
-  "checkedAt": "2026-12-08T21:08:52.104Z"
+  "checkedAt": "2026-12-09T23:53:06.399Z"
 }
