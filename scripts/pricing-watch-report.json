@@ -1,41 +1,13 @@
 {
   "changed": [
     {
-      "slug": "claude-code",
-      "name": "Claude Code",
-      "url": "https://claude.com/pricing",
-      "prevTextLength": 24236,
-      "newTextLength": 24762
-    },
-    {
-      "slug": "cursor",
-      "name": "Cursor",
-      "url": "https://cursor.com/pricing",
-      "prevTextLength": 4188,
-      "newTextLength": 4198
-    },
-    {
       "slug": "openai-codex",
       "name": "ChatGPT / Codex",
       "url": "https://openai.com/chatgpt/pricing/",
-      "prevTextLength": 18802,
-      "newTextLength": 18514
-    },
-    {
-      "slug": "gemini-cli",
-      "name": "Gemini CLI / Code Assist",
-      "url": "https://codeassist.google/products/business",
-      "prevTextLength": 5411,
-      "newTextLength": 5411
-    },
-    {
-      "slug": "warp",
-      "name": "Warp",
-      "url": "https://www.warp.dev/pricing",
-      "prevTextLength": 52110,
-      "newTextLength": 52140
+      "prevTextLength": 18514,
+      "newTextLength": 19508
     }
   ],
   "errored": [],
-  "checkedAt": "2026-12-11T02:19:30.551Z"
+  "checkedAt": "2026-12-12T02:08:50.654Z"
 }
