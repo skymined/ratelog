@@ -1,13 +1,5 @@
 {
-  "changed": [
-    {
-      "slug": "openai-codex",
-      "name": "ChatGPT / Codex",
-      "url": "https://openai.com/chatgpt/pricing/",
-      "prevTextLength": 18514,
-      "newTextLength": 19508
-    }
-  ],
+  "changed": [],
   "errored": [],
-  "checkedAt": "2026-12-12T02:08:50.654Z"
+  "checkedAt": "2026-12-13T00:52:19.952Z"
 }
