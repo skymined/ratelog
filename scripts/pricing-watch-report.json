@@ -1,5 +1,27 @@
 {
-  "changed": [],
+  "changed": [
+    {
+      "slug": "cursor",
+      "name": "Cursor",
+      "url": "https://cursor.com/pricing",
+      "prevTextLength": 4198,
+      "newTextLength": 4198
+    },
+    {
+      "slug": "openai-codex",
+      "name": "ChatGPT / Codex",
+      "url": "https://openai.com/chatgpt/pricing/",
+      "prevTextLength": 19508,
+      "newTextLength": 19481
+    },
+    {
+      "slug": "replit-agent",
+      "name": "Replit Agent",
+      "url": "https://replit.com/pricing",
+      "prevTextLength": 3203,
+      "newTextLength": 3231
+    }
+  ],
   "errored": [],
-  "checkedAt": "2026-12-13T00:52:19.952Z"
+  "checkedAt": "2026-12-14T00:31:29.635Z"
 }
