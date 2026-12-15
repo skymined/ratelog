@@ -1,6 +1,20 @@
 {
   "changed": [
     {
+      "slug": "claude-code",
+      "name": "Claude Code",
+      "url": "https://claude.com/pricing",
+      "prevTextLength": 24762,
+      "newTextLength": 24741
+    },
+    {
+      "slug": "github-copilot",
+      "name": "GitHub Copilot",
+      "url": "https://github.com/features/copilot/plans",
+      "prevTextLength": 43820,
+      "newTextLength": 43904
+    },
+    {
       "slug": "cursor",
       "name": "Cursor",
       "url": "https://cursor.com/pricing",
@@ -11,17 +25,17 @@
       "slug": "openai-codex",
       "name": "ChatGPT / Codex",
       "url": "https://openai.com/chatgpt/pricing/",
-      "prevTextLength": 19508,
-      "newTextLength": 19481
+      "prevTextLength": 19481,
+      "newTextLength": 19339
     },
     {
-      "slug": "replit-agent",
-      "name": "Replit Agent",
-      "url": "https://replit.com/pricing",
-      "prevTextLength": 3203,
-      "newTextLength": 3231
+      "slug": "amazon-q-developer",
+      "name": "Amazon Q Developer",
+      "url": "https://aws.amazon.com/q/developer/pricing/",
+      "prevTextLength": 17793,
+      "newTextLength": 17813
     }
   ],
   "errored": [],
-  "checkedAt": "2026-12-14T00:31:29.635Z"
+  "checkedAt": "2026-12-15T06:08:06.336Z"
 }
