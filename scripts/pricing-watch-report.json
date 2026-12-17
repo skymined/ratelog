@@ -1,27 +1,20 @@
 {
   "changed": [
     {
-      "slug": "github-copilot",
-      "name": "GitHub Copilot",
-      "url": "https://github.com/features/copilot/plans",
-      "prevTextLength": 43904,
-      "newTextLength": 43396
+      "slug": "amazon-q-developer",
+      "name": "Amazon Q Developer",
+      "url": "https://aws.amazon.com/q/developer/pricing/",
+      "prevTextLength": 17813,
+      "newTextLength": 17802
     },
     {
-      "slug": "gemini-cli",
-      "name": "Gemini CLI / Code Assist",
-      "url": "https://codeassist.google/products/business",
-      "prevTextLength": 6460,
-      "newTextLength": 5411
-    },
-    {
-      "slug": "cline",
-      "name": "Cline",
-      "url": "https://cline.bot/pricing",
-      "prevTextLength": 2876,
-      "newTextLength": 2742
+      "slug": "warp",
+      "name": "Warp",
+      "url": "https://www.warp.dev/pricing",
+      "prevTextLength": 52140,
+      "newTextLength": 44996
     }
   ],
   "errored": [],
-  "checkedAt": "2026-12-16T19:16:44.283Z"
+  "checkedAt": "2026-12-17T15:37:21.752Z"
 }
