@@ -1,20 +1,27 @@
 {
   "changed": [
     {
-      "slug": "amazon-q-developer",
-      "name": "Amazon Q Developer",
-      "url": "https://aws.amazon.com/q/developer/pricing/",
-      "prevTextLength": 17813,
-      "newTextLength": 17802
+      "slug": "claude-code",
+      "name": "Claude Code",
+      "url": "https://claude.com/pricing",
+      "prevTextLength": 24801,
+      "newTextLength": 24618
+    },
+    {
+      "slug": "cursor",
+      "name": "Cursor",
+      "url": "https://cursor.com/pricing",
+      "prevTextLength": 4198,
+      "newTextLength": 4207
     },
     {
       "slug": "warp",
       "name": "Warp",
       "url": "https://www.warp.dev/pricing",
-      "prevTextLength": 52140,
-      "newTextLength": 44996
+      "prevTextLength": 44996,
+      "newTextLength": 44891
     }
   ],
   "errored": [],
-  "checkedAt": "2026-12-17T15:37:21.752Z"
+  "checkedAt": "2026-12-18T15:36:12.245Z"
 }
