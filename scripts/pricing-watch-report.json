@@ -1,27 +1,27 @@
 {
   "changed": [
     {
-      "slug": "claude-code",
-      "name": "Claude Code",
-      "url": "https://claude.com/pricing",
-      "prevTextLength": 24801,
-      "newTextLength": 24618
+      "slug": "github-copilot",
+      "name": "GitHub Copilot",
+      "url": "https://github.com/features/copilot/plans",
+      "prevTextLength": 43396,
+      "newTextLength": 43332
     },
     {
-      "slug": "cursor",
-      "name": "Cursor",
-      "url": "https://cursor.com/pricing",
-      "prevTextLength": 4198,
-      "newTextLength": 4207
+      "slug": "kiro",
+      "name": "Kiro",
+      "url": "https://kiro.dev/pricing/",
+      "prevTextLength": 16849,
+      "newTextLength": 16891
     },
     {
-      "slug": "warp",
-      "name": "Warp",
-      "url": "https://www.warp.dev/pricing",
-      "prevTextLength": 44996,
-      "newTextLength": 44891
+      "slug": "cline",
+      "name": "Cline",
+      "url": "https://cline.bot/pricing",
+      "prevTextLength": 2742,
+      "newTextLength": 2743
     }
   ],
   "errored": [],
-  "checkedAt": "2026-12-18T15:36:12.245Z"
+  "checkedAt": "2026-12-19T14:51:56.992Z"
 }
