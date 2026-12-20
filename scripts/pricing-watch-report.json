@@ -1,27 +1,13 @@
 {
   "changed": [
     {
-      "slug": "github-copilot",
-      "name": "GitHub Copilot",
-      "url": "https://github.com/features/copilot/plans",
-      "prevTextLength": 43396,
-      "newTextLength": 43332
-    },
-    {
-      "slug": "kiro",
-      "name": "Kiro",
-      "url": "https://kiro.dev/pricing/",
-      "prevTextLength": 16849,
-      "newTextLength": 16891
-    },
-    {
-      "slug": "cline",
-      "name": "Cline",
-      "url": "https://cline.bot/pricing",
-      "prevTextLength": 2742,
-      "newTextLength": 2743
+      "slug": "warp",
+      "name": "Warp",
+      "url": "https://www.warp.dev/pricing",
+      "prevTextLength": 44891,
+      "newTextLength": 44815
     }
   ],
   "errored": [],
-  "checkedAt": "2026-12-19T14:51:56.992Z"
+  "checkedAt": "2026-12-20T15:02:34.397Z"
 }
