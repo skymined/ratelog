@@ -1,20 +1,5 @@
 {
-  "changed": [
-    {
-      "slug": "windsurf",
-      "name": "Devin Desktop (formerly Windsurf)",
-      "url": "https://devin.ai/pricing",
-      "prevTextLength": 5508,
-      "newTextLength": 5725
-    },
-    {
-      "slug": "gemini-cli",
-      "name": "Gemini CLI / Code Assist",
-      "url": "https://codeassist.google/products/business",
-      "prevTextLength": 6101,
-      "newTextLength": 5418
-    }
-  ],
+  "changed": [],
   "errored": [],
-  "checkedAt": "2026-12-24T16:08:11.738Z"
+  "checkedAt": "2026-12-25T16:13:39.302Z"
 }
