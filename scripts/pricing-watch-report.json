@@ -1,13 +1,5 @@
 {
-  "changed": [
-    {
-      "slug": "cursor",
-      "name": "Cursor",
-      "url": "https://cursor.com/pricing",
-      "prevTextLength": 4207,
-      "newTextLength": 4207
-    }
-  ],
+  "changed": [],
   "errored": [],
-  "checkedAt": "2026-12-27T15:51:29.603Z"
+  "checkedAt": "2026-12-28T19:45:07.812Z"
 }
