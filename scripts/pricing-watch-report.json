@@ -1,5 +1,13 @@
 {
-  "changed": [],
+  "changed": [
+    {
+      "slug": "warp",
+      "name": "Warp",
+      "url": "https://www.warp.dev/pricing",
+      "prevTextLength": 44815,
+      "newTextLength": 44839
+    }
+  ],
   "errored": [],
-  "checkedAt": "2026-12-28T19:45:07.812Z"
+  "checkedAt": "2026-12-29T16:57:05.008Z"
 }
