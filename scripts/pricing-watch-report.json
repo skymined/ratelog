@@ -1,13 +1,20 @@
 {
   "changed": [
     {
+      "slug": "gemini-cli",
+      "name": "Gemini CLI / Code Assist",
+      "url": "https://codeassist.google/products/business",
+      "prevTextLength": 5418,
+      "newTextLength": 3200
+    },
+    {
       "slug": "warp",
       "name": "Warp",
       "url": "https://www.warp.dev/pricing",
-      "prevTextLength": 44815,
-      "newTextLength": 44839
+      "prevTextLength": 44839,
+      "newTextLength": 39100
     }
   ],
   "errored": [],
-  "checkedAt": "2026-12-29T16:57:05.008Z"
+  "checkedAt": "2026-12-30T16:48:50.427Z"
 }
