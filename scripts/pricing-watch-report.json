@@ -1,13 +1,41 @@
 {
   "changed": [
     {
+      "slug": "github-copilot",
+      "name": "GitHub Copilot",
+      "url": "https://github.com/features/copilot/plans",
+      "prevTextLength": 43332,
+      "newTextLength": 43332
+    },
+    {
+      "slug": "cursor",
+      "name": "Cursor",
+      "url": "https://cursor.com/pricing",
+      "prevTextLength": 4207,
+      "newTextLength": 4207
+    },
+    {
       "slug": "gemini-cli",
       "name": "Gemini CLI / Code Assist",
       "url": "https://codeassist.google/products/business",
-      "prevTextLength": 3200,
-      "newTextLength": 3107
+      "prevTextLength": 3107,
+      "newTextLength": 5418
+    },
+    {
+      "slug": "replit-agent",
+      "name": "Replit Agent",
+      "url": "https://replit.com/pricing",
+      "prevTextLength": 3255,
+      "newTextLength": 3255
+    },
+    {
+      "slug": "cline",
+      "name": "Cline",
+      "url": "https://cline.bot/pricing",
+      "prevTextLength": 2763,
+      "newTextLength": 2763
     }
   ],
   "errored": [],
-  "checkedAt": "2026-12-31T16:58:40.615Z"
+  "checkedAt": "2027-01-01T17:05:55.377Z"
 }
